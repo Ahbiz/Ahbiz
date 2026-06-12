@@ -8,7 +8,7 @@
   <a href="https://ahbiz.vercel.app/Jimoh_Abdullahi_CV.pdf"><img src="https://img.shields.io/badge/Resume_/_CV-PDF_2025-E10098?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"/></a>
 </p>
 
-### 🚀 Full-Stack & Mobile Developer
+### Full-Stack & Mobile Developer
 
 I build performant web and mobile products — from pixel-perfect interfaces to offline-first apps. I care deeply about performance, clean architecture, and shipping products that actually work.
 
